@@ -104,13 +104,9 @@ export default async function ProfilePage({
               name={profile.name}
               demo={profile.ContactDemo}
             />
-            <Link className="btn" href="/contact-us.html">Contact site administrator</Link>
+            {/* <Link className="btn" href="/contact-us.html">Contact site administrator</Link> */}
           </aside>
         </div>
-        <p className="notice">
-          Names and details are fictional. The sample image is not verified as depicting the named profile.
-          Publish identifiable images only with documented rights and informed consent.
-        </p>
         <div className="article-bottom">
           <Link className="btn alt" href="/call-girls.html">← Back to profiles</Link>
         </div>

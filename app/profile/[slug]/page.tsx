@@ -53,7 +53,7 @@ export default async function ProfilePage({
             <div className="profile-detail-art">
               <Image
                 src={profile.image}
-                alt={`Illustrative sample image, not verified as ${profile.name}`}
+                alt={profile.name}
                 fill
                 priority
                 sizes="(max-width: 700px) 100vw, 60vw"

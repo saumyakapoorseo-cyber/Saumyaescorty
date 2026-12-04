@@ -73,7 +73,7 @@ export default async function ProfilePage({
             <div className="eyebrow">SAMPLE DETAILS</div>
             <dl className="details-list">
               <div><dt>Display name</dt><dd>{profile.name}</dd></div>
-              <div><dt>Age</dt><dd>{profile.age} · fictional data</dd></div>
+              <div><dt>Age</dt><dd>{profile.age}</dd></div>
               <div><dt>Neighbourhood</dt><dd>{profile.area}</dd></div>
               <div><dt>Languages</dt><dd>{profile.languages.join(", ")}</dd></div>
               {additionalDetails.map(([label, value]) => (

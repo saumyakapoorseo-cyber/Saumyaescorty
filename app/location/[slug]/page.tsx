@@ -16,10 +16,10 @@ export async function generateMetadata({
   const { slug } = await params;
   const location = locations.find((item) => item.slug === slug.replace(/\.html$/, ""));
   return {
-    title: location ? `${location.title} neighbourhood guide` : "Location",
+    title: location ? `${location.title} location guide` : "Location",
     description: location
-      ? `Read the ${location.title} neighbourhood guide and explore this area of Bengaluru.`
-      : "Explore Bengaluru neighbourhood guides.",
+      ? `Read the ${location.title} location guide and explore this area of Bengaluru.`
+      : "Explore Bengaluru location guides.",
   };
 }
 
@@ -40,7 +40,7 @@ export default async function LocationPage({
         <div className="wrap">
           <div className="eyebrow"><Link href="/location.html">LOCATIONS</Link> / BENGALURU</div>
           <h1 className="page-title">{location.title}</h1>
-          <p className="muted">Neighbourhood directory page · {shown[0]?.City ?? "Bengaluru"}</p>
+          <p className="muted">Location directory page · {shown[0]?.City ?? "Bengaluru"}</p>
           <div className="location-detail-image">
             <Image src={location.image} alt={`${location.title}, Bengaluru`} fill priority sizes="(max-width: 700px) 100vw, 1180px" />
           </div>
@@ -57,7 +57,7 @@ export default async function LocationPage({
         </div>
         {shown.length
           ? <ProfileGrid items={shown} />
-          : <div className="panel empty-state">No profiles are currently assigned to this neighbourhood. <Link href="/call-girls.html">Browse all profiles →</Link></div>}
+          : <div className="panel empty-state">No profiles are currently assigned to this location. <Link href="/call-girls.html">Browse all profiles →</Link></div>}
         <div className="article-bottom"><Link className="btn alt" href="/location.html">← All locations</Link></div>
       </section>
     </>

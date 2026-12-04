@@ -2,7 +2,7 @@ const faqs = [
   {
     question: "What is the Saumya Kapoor website?",
     answer:
-      "It is a directory-style website concept with profile, category, neighbourhood, gallery and editorial pages. The sample entries demonstrate the site's layout and navigation.",
+      "It is a directory-style website concept with profile, category, location, gallery and editorial pages. The sample entries demonstrate the site's layout and navigation.",
   },
   {
     question: "Are the profile details verified?",
@@ -30,9 +30,9 @@ const faqs = [
       "No. This project is currently an informational demonstration. It does not provide booking, payment, subscription, messaging or introduction functionality.",
   },
   {
-    question: "How are neighbourhood pages organized?",
+    question: "How are location pages organized?",
     answer:
-      "The Locations index groups demonstration pages by neighbourhood. Open a neighbourhood card to see its location page and any sample entries associated with it.",
+      "The Locations index groups demonstration pages by location. Open a location card to see its location page and any sample entries associated with it.",
   },
   {
     question: "What are category pages for?",

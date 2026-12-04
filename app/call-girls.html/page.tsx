@@ -13,7 +13,7 @@ export default function Page() {
           <h1 className="page-title">Explore all profiles</h1>
           <p className="muted">
             Browse the sample profile directory and filter by name,
-            neighbourhood or language.
+            location or language.
           </p>
         </div>
       </section>

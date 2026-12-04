@@ -6,12 +6,12 @@ const articles: Record<string,{intro:string,sections:{heading:string,body:string
   {heading:"Start with the directory",body:"Use the category and location indexes to understand how the sample website is organized. Each page is designed to provide a clear route back to the main directory."},
   {heading:"Understand sample content",body:"All supplied names and profile details are fictional placeholders. They are included to demonstrate page layouts and must not be represented as real people or verified listings."},
   {heading:"Browse responsibly",body:"Respect privacy, consent and applicable law. Do not copy personal details or images without permission."}]},
- "neighbourhood-guide": {intro:"This article page demonstrates a local information layout. It does not advertise, arrange or facilitate services.",sections:[
-  {heading:"Location information",body:"The location index groups sample pages by neighbourhood so visitors can explore the site's structure."},
+ "location-guide": {intro:"This article page demonstrates a local information layout. It does not advertise, arrange or facilitate services.",sections:[
+  {heading:"Location information",body:"The location index groups sample pages by location so visitors can explore the site's structure."},
   {heading:"No service arrangements",body:"This website template has no booking, payment, messaging or introduction functionality. No availability or service claims are made."},
   {heading:"Accuracy matters",body:"Before publishing any location-specific information, verify it and remove claims that cannot be substantiated."}]},
  "responsible-publishing": {intro:"A sample editorial update explaining the purpose and boundaries of this directory website.",sections:[
-  {heading:"A directory-first experience",body:"The site brings category pages, neighbourhood indexes, profile previews and editorial information into one consistent navigation system."},
+  {heading:"A directory-first experience",body:"The site brings category pages, location indexes, profile previews and editorial information into one consistent navigation system."},
   {heading:"Editorial standards",body:"Published material should be original, accurate, respectful and reviewed before release. Avoid misleading claims and unauthorized personal content."},
   {heading:"Privacy and corrections",body:"Provide a monitored way for people to raise privacy concerns and request correction or removal of content."}]}
 };

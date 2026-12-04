@@ -1,6 +1,6 @@
 # Saumya Kapoor — Bengaluru Directory Website
 
-A responsive multi-page Next.js website inspired by the information architecture of the supplied reference website. It includes a home page, directory index, category pages, neighbourhood pages, profile detail pages, gallery, videos, journal, contact, FAQ, site information, privacy and terms pages, plus an automatically generated XML sitemap and robots.txt.
+A responsive multi-page Next.js website inspired by the information architecture of the supplied reference website. It includes a home page, directory index, category pages, location pages, profile detail pages, gallery, videos, journal, contact, FAQ, site information, privacy and terms pages, plus an automatically generated XML sitemap and robots.txt.
 
 ## Requirements
 - Node.js 20.9 or newer
@@ -31,7 +31,7 @@ For local development, copy `.env.example` to `.env.local` and replace the examp
 - `/` — Home
 - `/call-girls.html` — Profile directory with search, area filter and sorting
 - `/Category.html` and `/Category/[slug].html` — Category index and detail pages
-- `/location.html` and `/location/[slug].html` — Neighbourhood index and detail pages
+- `/location.html` and `/location/[slug].html` — Location index and detail pages
 - `/profile/[slug].html` — Profile detail pages
 - `/gallery.html`, `/videos.html`, `/blog.html`, `/blog/[slug].html`
 - `/about.html`, `/price.html`, `/faq.html`, `/contact-us.html`

@@ -74,7 +74,7 @@ export default async function ProfilePage({
             <dl className="details-list">
               <div><dt>Display name</dt><dd>{profile.name}</dd></div>
               <div><dt>Age</dt><dd>{profile.age}</dd></div>
-              <div><dt>Neighbourhood</dt><dd>{profile.area}</dd></div>
+              <div><dt>Location</dt><dd>{profile.area}</dd></div>
               <div><dt>Languages</dt><dd>{profile.languages.join(", ")}</dd></div>
               {additionalDetails.map(([label, value]) => (
                 <div key={label}><dt>{label}</dt><dd>{value}</dd></div>

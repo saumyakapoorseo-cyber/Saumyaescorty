@@ -8,7 +8,7 @@ export default function SiteLocations() {
         <div className="site-locations-heading">
           <div>
             <div className="eyebrow">BENGALURU CITY GUIDE</div>
-            <h2 id="site-locations-title">Explore all neighbourhoods</h2>
+            <h2 id="site-locations-title">Explore all locations</h2>
             <p>Browse the directory by location.</p>
           </div>
           <Link href="/location.html" className="site-locations-link">

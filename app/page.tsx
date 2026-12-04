@@ -12,15 +12,15 @@ export const metadata: Metadata = {
 const bengaluruOverview = [
   {
     title: "Bengaluru at a glance",
-    text: "Bengaluru, also known as Bangalore, is the capital of Karnataka and a major city in southern India. It is often associated with technology and business, but its identity is broader: residential neighbourhoods, education, arts, food, parks, markets and long-standing communities all shape the city. Bengaluru has grown across a wide urban area, and place names can describe anything from a single street corridor to a collection of residential blocks. A useful local guide therefore starts with clear area names, accurate addresses and links between related districts. This overview introduces the locations in this website as a browsing aid; it is not a definitive map, live travel guide or statement about every street. Use it as an orientation before checking current local information.",
+    text: "Bengaluru, also known as Bangalore, is the capital of Karnataka and a major city in southern India. It is often associated with technology and business, but its identity is broader: residential locations, education, arts, food, parks, markets and long-standing communities all shape the city. Bengaluru has grown across a wide urban area, and place names can describe anything from a single street corridor to a collection of residential blocks. A useful local guide therefore starts with clear area names, accurate addresses and links between related districts. This overview introduces the locations in this website as a browsing aid; it is not a definitive map, live travel guide or statement about every street. Use it as an orientation before checking current local information.",
   },
   {
-    title: "Understanding Bengaluru neighbourhoods",
-    text: "Neighbourhood boundaries in Bengaluru are often practical rather than sharply defined. Residents may use a nearby landmark, main road, block or well-known locality name to describe where they are. Different maps and local conversations can therefore use area labels in slightly different ways. A page called Banaswadi, Hebbal or Whitefield provides a useful starting point, but it does not replace a complete street address. In this guide, neighbourhood names are used consistently so visitors can move between location pages and compare parts of the city. For a real appointment, commute or delivery, confirm the exact building and current route with a live map or the relevant local service. This distinction keeps a directory label helpful without suggesting that it marks an official boundary.",
+    title: "Understanding Bengaluru locations",
+    text: "Location boundaries in Bengaluru are often practical rather than sharply defined. Residents may use a nearby landmark, main road, block or well-known locality name to describe where they are. Different maps and local conversations can therefore use area labels in slightly different ways. A page called Banaswadi, Hebbal or Whitefield provides a useful starting point, but it does not replace a complete street address. In this guide, location names are used consistently so visitors can move between location pages and compare parts of the city. For a real appointment, commute or delivery, confirm the exact building and current route with a live map or the relevant local service. This distinction keeps a directory label helpful without suggesting that it marks an official boundary.",
   },
   {
     title: "Central Bengaluru locations",
-    text: "MG Road, Brigade Road, Shivajinagar and Majestic are well-known central Bengaluru area names, each connected with a different mix of city activity. MG Road and Brigade Road are associated with central shopping, offices and dining, while Shivajinagar has busy commercial streets and Majestic is a major transport district. The areas sit close enough to appear together in many city searches, but they are not interchangeable destinations. Specific streets and buildings matter, especially when planning a walk or transfer between places. Use the individual pages in this directory to browse each name separately, then check current directions before travelling. Local access, opening times and road conditions can change, so this guide stays at neighbourhood level rather than promising live information.",
+    text: "MG Road, Brigade Road, Shivajinagar and Majestic are well-known central Bengaluru area names, each connected with a different mix of city activity. MG Road and Brigade Road are associated with central shopping, offices and dining, while Shivajinagar has busy commercial streets and Majestic is a major transport district. The areas sit close enough to appear together in many city searches, but they are not interchangeable destinations. Specific streets and buildings matter, especially when planning a walk or transfer between places. Use the individual pages in this directory to browse each name separately, then check current directions before travelling. Local access, opening times and road conditions can change, so this guide stays at location level rather than promising live information.",
   },
   {
     title: "North and north-west Bengaluru",
@@ -31,12 +31,12 @@ const bengaluruOverview = [
     text: "Indiranagar, KR Puram, Marathahalli and Whitefield are among the eastern Bengaluru names included in this location guide. They represent varied urban settings, from residential blocks and shopping streets to major employment and commercial areas. Their shared direction on a map does not mean they are close to one another; journeys can cover a substantial distance and pass through busy road corridors. A locality name can help narrow a search, while a street, phase, campus or nearby landmark makes the destination more precise. The directory links each area to its own page and shows how location-based browsing can work. Check live traffic, public transport and access details before travelling, as development and travel conditions can change.",
   },
   {
-    title: "Southern and south-eastern neighbourhoods",
-    text: "Jayanagar, JP Nagar, BTM Layout, HSR Layout, Koramangala and Electronic City are among the southern and south-eastern area names that visitors can explore here. Their character varies: some have established residential blocks and markets, while others include offices, campuses, apartment communities and busy commercial streets. BTM, HSR and Koramangala are often searched together, but each has distinct sectors, roads and local destinations. Electronic City covers a broad area, so phase and building details are especially useful. The neighbourhood pages let visitors move from a broad city view to an individual area. They do not provide real-time routes or verified listings; check exact addresses and up-to-date local information before making arrangements.",
+    title: "Southern and south-eastern locations",
+    text: "Jayanagar, JP Nagar, BTM Layout, HSR Layout, Koramangala and Electronic City are among the southern and south-eastern area names that visitors can explore here. Their character varies: some have established residential blocks and markets, while others include offices, campuses, apartment communities and busy commercial streets. BTM, HSR and Koramangala are often searched together, but each has distinct sectors, roads and local destinations. Electronic City covers a broad area, so phase and building details are especially useful. The location pages let visitors move from a broad city view to an individual area. They do not provide real-time routes or verified listings; check exact addresses and up-to-date local information before making arrangements.",
   },
   {
     title: "Western and south-western Bengaluru",
-    text: "Vijayanagar and RR Nagar add western and south-western coverage to this Bengaluru neighbourhood index. Both names can refer to areas with residential layouts, local shopping and community destinations, and both are useful starting points for exploring this side of the city. The wider region includes multiple roads and pockets, so a locality name alone may not identify a precise destination. Checking a phase, street or landmark helps distinguish nearby places and plan a more direct route. In the directory, these pages sit alongside central, northern, eastern and southern locations, giving visitors a consistent way to browse the whole set. Descriptions are kept general; confirm current access and transport details with live local sources.",
+    text: "Vijayanagar and RR Nagar add western and south-western coverage to this Bengaluru location index. Both names can refer to areas with residential layouts, local shopping and community destinations, and both are useful starting points for exploring this side of the city. The wider region includes multiple roads and pockets, so a locality name alone may not identify a precise destination. Checking a phase, street or landmark helps distinguish nearby places and plan a more direct route. In the directory, these pages sit alongside central, northern, eastern and southern locations, giving visitors a consistent way to browse the whole set. Descriptions are kept general; confirm current access and transport details with live local sources.",
   },
   {
     title: "How to use this Bengaluru location guide",
@@ -162,7 +162,7 @@ export default function Home() {
               <h3>Find profile examples</h3>
               <p>
                 Use the directory search to filter sample entries by name,
-                neighbourhood or language, then sort the results to scan the
+                location or language, then sort the results to scan the
                 layout.
               </p>
               <Link className="profile-link" href="/call-girls.html">
@@ -171,14 +171,14 @@ export default function Home() {
             </article>
             <article className="tile">
               <div className="eyebrow">02 · LOCATIONS</div>
-              <h3>Explore neighbourhood pages</h3>
+              <h3>Explore location pages</h3>
               <p>
-                Open the Bengaluru location index to browse the neighbourhood
+                Open the Bengaluru location index to browse the location
                 names included in this site and view their connected directory
                 pages.
               </p>
               <Link className="profile-link" href="/location.html">
-                View all neighbourhoods ↗
+                View all locations ↗
               </Link>
             </article>
             <article className="tile">
@@ -250,12 +250,12 @@ export default function Home() {
             <h2>
               Explore Bengaluru
               <br />
-              by neighbourhood.
+              by location.
             </h2>
             <p className="muted">
               The location index includes areas such as Indiranagar,
               Koramangala, HSR Layout, BTM Layout, Whitefield and Electronic
-              City. Open a neighbourhood page to see how location-based
+              City. Open a location page to see how location-based
               navigation connects with the directory.
             </p>
             <Link href="/location.html" className="btn">
@@ -330,7 +330,7 @@ export default function Home() {
           <div className="bengaluru-overview-heading">
             <div className="eyebrow">BENGALURU LOCATION GUIDE</div>
             <h2 id="bengaluru-overview-title">
-              A guide to Bengaluru and its neighbourhoods
+              A guide to Bengaluru and its locations
             </h2>
             <p className="muted">
               An overview of the city areas represented in this directory. Use
@@ -350,7 +350,7 @@ export default function Home() {
             <div className="city-guide-intro">
               <h3>Bengaluru, area by area</h3>
               <p className="muted">
-                Bengaluru is a large, varied city, and its neighbourhood names
+                Bengaluru is a large, varied city, and its location names
                 are useful for understanding how different parts of the urban
                 area fit together. This guide introduces central, northern,
                 eastern, southern and western locations, then explains how to
@@ -359,7 +359,7 @@ export default function Home() {
                 this website are fictional placeholders.
               </p>
               <Link className="text-link" href="/location.html">
-                Browse the full neighbourhood index →
+                Browse the full location index →
               </Link>
             </div>
           </div>

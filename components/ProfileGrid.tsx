@@ -38,7 +38,7 @@ export default function ProfileGrid({ items }: { items: Profile[] }) {
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search profiles or neighbourhoods"
+            placeholder="Search profiles or locations"
             aria-label="Search profiles"
           />
         </label>

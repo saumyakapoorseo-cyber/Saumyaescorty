@@ -782,6 +782,15 @@ select {
   color: white;
   margin-bottom: 18px;
 }
+.video-player {
+  width: 100%;
+  height: clamp(180px, 22vw, 260px);
+  display: block;
+  object-fit: contain;
+  background: #000;
+  margin-bottom: 18px;
+  border-radius: 14px;
+}
 .video-placeholder span {
   border: 1px solid #ffffff99;
   border-radius: 50%;

@@ -15,7 +15,7 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const profile = profiles.find((item) => item.slug === slug.replace(/\.html$/, ""));
-  return { title: profile ? `${profile.name} | Sample profile` : "Profile" };
+  return { title: profile ? `${profile.name}` : "Profile" };
 }
 
 export default async function ProfilePage({
@@ -41,7 +41,7 @@ export default async function ProfilePage({
       <section className="page-hero">
         <div className="wrap">
           <div className="eyebrow">
-            <Link href="/call-girls.html">PROFILES</Link> / SAMPLE PROFILE
+            <Link href="/call-girls.html">PROFILES</Link>
           </div>
           <h1 className="page-title">{profile.name}</h1>
           <p className="muted">{profile.City} · {profile.area}</p>

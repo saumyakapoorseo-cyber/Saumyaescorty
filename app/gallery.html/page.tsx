@@ -1,6 +1,12 @@
 import Image from "next/image";
 import {profileImages} from "@/lib/data";
-export const metadata = { title: "Gallery", description: "Gallery information and publishing standards." };
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+export const metadata: Metadata = createPageMetadata({
+  title: "Gallery",
+  description: "View the rights-cleared gallery index and learn about responsible image publishing.",
+  path: "/gallery.html",
+});
 const items = profileImages.map((src,index)=>({src,title:`Sample image ${String(index+1).padStart(2,"0")}`}));
 export default function Page(){return <>
  <section className="page-hero"><div className="wrap"><div className="eyebrow">Media library</div><h1 className="page-title">Gallery</h1><p className="muted">A considered space for approved, rights-cleared editorial media.</p></div></section>

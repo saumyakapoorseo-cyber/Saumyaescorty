@@ -4,10 +4,14 @@ import Link from "next/link";
 import { categories, locations, profiles } from "@/lib/data";
 import CategoryCard from "@/components/CategoryCard";
 import ProfileGrid from "@/components/ProfileGrid";
+import { createPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = {
-  title: "Bengaluru Escorts & Call Girls Directory",
-  description:
-    "Explore a Bengaluru Escorts & Call Girls directory with category indexes, search filters, editorial guides and fictional profile examples.",
+  ...createPageMetadata({
+    title: "Bengaluru Escorts & Call Girls Directory",
+    description:
+      "Explore a Bengaluru escorts and call girls directory with category indexes, location guides, editorial resources and fictional profile examples.",
+    path: "/",
+  }),
 };
 const bengaluruOverview = [
   {

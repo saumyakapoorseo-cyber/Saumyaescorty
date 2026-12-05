@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ProfileGrid from "@/components/ProfileGrid";
 import { locationSlugForArea, locations, profiles } from "@/lib/data";
+import { createPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return locations.map((location) => ({ slug: `${location.slug}.html` }));
@@ -15,12 +16,12 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const location = locations.find((item) => item.slug === slug.replace(/\.html$/, ""));
-  return {
-    title: location ? `${location.title} location guide` : "Location",
-    description: location
-      ? `Read the ${location.title} location guide and explore this area of Bengaluru.`
-      : "Explore Bengaluru location guides.",
-  };
+  if (!location) return { title: "Location", robots: { index: false, follow: false } };
+  return createPageMetadata({
+    title: `${location.title} location guide`,
+    description: `Explore ${location.title}, Bengaluru, through this location guide and nearby directory profile examples.`,
+    path: `/location/${location.slug}.html`,
+  });
 }
 
 export default async function LocationPage({

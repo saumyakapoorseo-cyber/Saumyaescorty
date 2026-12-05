@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactActions } from "@/components/ContactActions";
 import { profiles } from "@/lib/data";
+import { createPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return profiles.map((profile) => ({ slug: `${profile.slug}.html` }));
@@ -15,7 +16,12 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const profile = profiles.find((item) => item.slug === slug.replace(/\.html$/, ""));
-  return { title: profile ? `${profile.name}` : "Profile" };
+  if (!profile) return { title: "Profile", robots: { index: false, follow: false } };
+  return createPageMetadata({
+    title: `${profile.name} profile`,
+    description: `View the fictional ${profile.name} profile layout for ${profile.area}, Bengaluru, including directory details and navigation.`,
+    path: `/profile/${profile.slug}.html`,
+  });
 }
 
 export default async function ProfilePage({

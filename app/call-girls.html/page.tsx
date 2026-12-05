@@ -1,9 +1,13 @@
 import { profiles } from "@/lib/data";
 import ProfileGrid from "@/components/ProfileGrid";
-export const metadata = {
-  title: "All profiles",
-  description: "Browse the sample profile directory.",
-};
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+export const metadata: Metadata = createPageMetadata({
+  title: "All fictional profile examples",
+  description:
+    "Browse and filter fictional profile examples in the Saumya Kapoor Bengaluru directory.",
+  path: "/call-girls.html",
+});
 export default function Page() {
   return (
     <>

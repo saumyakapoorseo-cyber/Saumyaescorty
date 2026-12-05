@@ -1,7 +1,10 @@
-export const metadata = {
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+export const metadata: Metadata = createPageMetadata({
   title: "Videos",
-  description: "Approved editorial video content.",
-};
+  description: "Browse approved editorial video content and learn about the sample website media library.",
+  path: "/videos.html",
+});
 
 const videos = [
   {

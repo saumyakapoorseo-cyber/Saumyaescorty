@@ -1,4 +1,12 @@
-export const metadata = { title: "About Saumya Kapoor" };
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata({
+  title: "About Saumya Kapoor",
+  description:
+    "Learn about the Saumya Kapoor Bengaluru directory concept, editorial standards and responsible publishing principles.",
+  path: "/about.html",
+});
 export default function Page() {
   return (
     <>

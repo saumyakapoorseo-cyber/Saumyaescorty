@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { blogposts } from "@/lib/data";
-export const metadata = {
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+export const metadata: Metadata = createPageMetadata({
   title: "Journal",
   description: "Guides and information about browsing this directory website.",
-};
+  path: "/blog.html",
+});
 export default function Page() {
   return (
     <>

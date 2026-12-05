@@ -802,7 +802,10 @@ const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const vercelHost =
   process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
 export const siteUrl = (
-  configuredSiteUrl ||
+  (configuredSiteUrl &&
+  !configuredSiteUrl.includes("your-production-domain.example")
+    ? configuredSiteUrl
+    : undefined) ||
   (vercelHost ? `https://${vercelHost}` : "http://localhost:3000")
 ).replace(/\/+$/, "");
 export const isProductionDeployment = process.env.VERCEL_ENV === "production";

@@ -1,7 +1,14 @@
 import { categories } from "@/lib/data";
 import CategoryCard from "@/components/CategoryCard";
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "Browse categories" };
+export const metadata: Metadata = createPageMetadata({
+  title: "Browse categories",
+  description:
+    "Explore topic-based category indexes in the Saumya Kapoor Bengaluru directory.",
+  path: "/Category.html",
+});
 
 export default function Page() {
   return (

@@ -1,4 +1,4 @@
-const faqs = [
+export const faqs = [
   {
     question: "What is the Saumya Kapoor website?",
     answer:

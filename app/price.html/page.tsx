@@ -1,4 +1,10 @@
-export const metadata = { title: "Site information", description: "Directory access and service information." };
+import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/seo";
+export const metadata: Metadata = createPageMetadata({
+  title: "Site information",
+  description: "Learn what this demonstration directory provides and how website access works.",
+  path: "/price.html",
+});
 export default function Page(){return <>
  <section className="page-hero"><div className="wrap"><div className="eyebrow">Site information</div><h1 className="page-title">Access & information</h1><p className="muted">A transparent overview of what this website currently provides.</p></div></section>
  <section className="page-content wrap"><div className="cards info-cards">
